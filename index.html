@@ -916,6 +916,21 @@
         // Data Pengalaman Kerja Lengkap + Slot Bukti Kerja (Sesuai CV)
         const experienceData = [
             {
+                id: 'exp-1798292722727',
+                initials: 'DM',
+                title: 'Digital Marketing',
+                company: 'Exodrinks Indonesia',
+                period: 'Oktober 2026 - Sekarang',
+                bullets: [
+                    'Administrasi & Pengelolaan BIG ORDER: Menangani pencatatan, koordinasi jadwal, konfirmasi pesanan jumlah besar, penyiapan dokumen/rekap transaksi, serta komunikasi pelanggan bulk order agar pemenuhan pesanan di outlet berjalan tepat waktu.',
+                    'Admin Media Sosial & Iklan Berbayar: Mengelola akun media sosial (Instagram & TikTok) mulai dari kalender konten, produksi foto/video pendek, copywriting, balasan DM/komentar, hingga kampanye Meta Ads/TikTok Ads lokal untuk mendorong awareness dan kunjungan.',
+                    'Promosi & Branding Event Tenant / Grand Opening (GO): Merancang flyer digital/cetak, poster, dan banner serta mengawal branding dan aktivasi promosi untuk Event Tenant maupun pembukaan toko Grand Opening (GO).',
+                    'Pengelolaan Google Maps (Google Business Profile): Memperbarui profil outlet (alamat, jam operasional, katalog foto, tautan pemesanan) dan merespons ulasan pelanggan secara berkala guna meningkatkan visibilitas lokal dan kepercayaan pembeli.',
+                    'Kolaborasi KOL, Food Delivery & Report Bulanan: Mengoordinasikan endorsement food vlogger/KOL, mengoptimalkan menu serta promo di GoFood, GrabFood, dan ShopeeFood, lalu menyusun laporan bulanan berisi evaluasi performa kanal, hasil event/GO, rekap BIG ORDER, dan rekomendasi strategi.'
+                ],
+                evidence: []
+            },
+            {
                 id: 'balioh',
                 initials: 'BT',
                 title: 'Business Development, Social Media & Creative Team',
@@ -1731,11 +1746,11 @@
             window.documentationCurrentPage = 1;
             window.documentationCategory = 'desain-poster';
             window.documentationBaseCategoryCounts = {
-                'desain-poster': 11,
-                'makanan-minuman': 23,
-                'foto-bareng': 9,
-                'acara-dokumentasi': 14,
-                'lainnya': 4
+                'desain-poster': 12,
+                'makanan-minuman': 26,
+                'foto-bareng': 15,
+                'acara-dokumentasi': 15,
+                'lainnya': 6
             };
             window.documentationCategoryCounts = { ...window.documentationBaseCategoryCounts };
             window.documentationCategoryLabels = {
@@ -1948,6 +1963,42 @@
         const hiddenDocumentationStorageKey = 'ariyanto-hidden-documentation-pages';
         const customDocumentationCategoriesStorageKey = 'ariyanto-custom-documentation-categories';
         const documentationPhotosDatabaseName = 'ariyanto-portfolio';
+        const publishedHiddenDocumentationPages = [
+            './documentation-pages/desain-poster/desain-poster-001.jpg',
+            './documentation-pages/desain-poster/desain-poster-002.jpg',
+            './documentation-pages/desain-poster/desain-poster-007.jpg',
+            './documentation-pages/desain-poster/desain-poster-008.jpg',
+            './documentation-pages/desain-poster/desain-poster-009.jpg',
+            './documentation-pages/desain-poster/desain-poster-010.jpg',
+            './documentation-pages/makanan-minuman/makanan-minuman-014.jpg',
+            './documentation-pages/makanan-minuman/makanan-minuman-015.jpg',
+            './documentation-pages/makanan-minuman/makanan-minuman-016.jpg',
+            './documentation-pages/makanan-minuman/makanan-minuman-017.jpg',
+            './documentation-pages/makanan-minuman/makanan-minuman-018.jpg',
+            './documentation-pages/makanan-minuman/makanan-minuman-019.jpg',
+            './documentation-pages/makanan-minuman/makanan-minuman-020.jpg',
+            './documentation-pages/makanan-minuman/makanan-minuman-021.jpg',
+            './documentation-pages/makanan-minuman/makanan-minuman-022.jpg',
+            './documentation-pages/makanan-minuman/makanan-minuman-023.jpg',
+            './documentation-pages/foto-bareng/foto-bareng-004.jpg',
+            './documentation-pages/foto-bareng/foto-bareng-009.jpg',
+            './documentation-pages/acara-dokumentasi/acara-dokumentasi-001.jpg',
+            './documentation-pages/acara-dokumentasi/acara-dokumentasi-006.jpg',
+            './documentation-pages/acara-dokumentasi/acara-dokumentasi-007.jpg',
+            './documentation-pages/acara-dokumentasi/acara-dokumentasi-008.jpg',
+            './documentation-pages/acara-dokumentasi/acara-dokumentasi-010.jpg',
+            './documentation-pages/acara-dokumentasi/acara-dokumentasi-011.jpg',
+            './documentation-pages/acara-dokumentasi/acara-dokumentasi-012.jpg',
+            './documentation-pages/acara-dokumentasi/acara-dokumentasi-013.jpg',
+            './documentation-pages/acara-dokumentasi/acara-dokumentasi-014.jpg',
+            './documentation-pages/foto-bareng/foto-bareng-003.jpg',
+            './documentation-pages/foto-bareng/foto-bareng-001.jpg',
+            './documentation-pages/foto-bareng/foto-bareng-002.jpg',
+            './documentation-pages/lainnya/lainnya-001.jpg',
+            './documentation-pages/lainnya/lainnya-002.jpg',
+            './documentation-pages/lainnya/lainnya-003.jpg',
+            './documentation-pages/foto-bareng/foto-bareng-005.jpg'
+        ];
 
         function getCustomDocumentationCategories() {
             const stored = localStorage.getItem(customDocumentationCategoriesStorageKey);
@@ -2188,7 +2239,7 @@
 
         function getHiddenDocumentationPages() {
             const stored = localStorage.getItem(hiddenDocumentationStorageKey);
-            if (!stored) return [];
+            if (!stored) return [...publishedHiddenDocumentationPages];
 
             let hiddenPages;
             try {
